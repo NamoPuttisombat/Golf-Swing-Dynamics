@@ -64,6 +64,4 @@ The comprehensive report included provides discussion and analysis of the CAD de
 - Matplotlib
 - Pillow
 
-##Academic Context
-Final Project - Dynamics
-New York University (NYU)
+Final Project - Dynamics | New York University (NYU)
