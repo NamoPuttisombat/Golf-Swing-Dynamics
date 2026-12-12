@@ -1,6 +1,5 @@
 #Golf Swing Dynamics
 
-##Project Overview
 This project investigates the dynamics of a motor-driven, single-plane golf swing - specifically focusing on a random point during the down swing. This is done through rigid-body mathematical modeling, SolidWorks CAD modeling, and Python simulations.
 
 The objective is to analyze the motion of the rotating assembly from its initial angular position to the intended impact position, evaluating both angular and linear kinematics. Additionally, energy transfer and motor power requirements are evaluated as well.
